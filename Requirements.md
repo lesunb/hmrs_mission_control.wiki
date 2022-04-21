@@ -35,8 +35,8 @@ Mission
 - [When possible, the design should avoid computation on robots]
 
 
-= Likely Changes:
-Some points of a system is likely to change between different missions and across different environments. We consider that the following are points more likely to change:
+# Likely Changes
+When designing the architecture, we should consider points of the system that is likely to change. We consider that the changes emerge due to changes in the environment, needed as a result of differences between missions, and across different environments. We consider that the following are points more likely to change:
 
 - The mission plan (i.e., the sequence of tasks that each robot is required to execute. The parameters of tasks) | Between requests, between different missions
 - The required set of skills required into missions | Between different missions
