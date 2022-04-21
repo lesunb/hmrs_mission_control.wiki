@@ -7,7 +7,8 @@ Mission
 % While evaluating the required capabilities required level of the battery, and time to execute a mission, the system may be required to consult external systems (e.g., a system that contains the map of the environment, with updated information about the availability of corridors).
 
 
-=== Requirements
+Requirements
+============
 
 # The system should support an heterogeneous fleet, by taking into account the robot capabilities
 
