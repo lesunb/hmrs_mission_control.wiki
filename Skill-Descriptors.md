@@ -1,0 +1,7 @@
+A Skill Descriptor should implement the interface SkillDescriptor, implementing the method estimate. 
+
+`def estimate(self, task_context: TaskContext) -> Tuple[Estimate, Any]:`
+
+A Skill Descriptor can use a Environment Description Service, in which case it should be declared as an argument in the constructor. For example, the NavigationSkillDescriptor, uses a RoutesEnvironmentDescriptor, and its constructor as as follows: 
+
+`def estimate(self, task_context: TaskContext) -> Tuple[Estimate, Any]:`
