@@ -2,9 +2,9 @@ Mission Control was designed to coordinate missions of heterogeneous robots in t
 
 Mission
 -------
-% Each mission can be decomposed into tasks that are to be executed by specific roles within the plan. Condition in the environment can influence the mission plan.
-% The coordinating system receives mission requests, with mission plans, involving one or more roles assigned to robots, and coordinates the executing by assigning robots to these roles. The assigned robots should be chosen between the ones available in the environment. The system should avoid failures due to low battery level by assigning only robots with sufficient batteries. The system should select only robots that have the required capabilities. If more than one robot is capable of fulfilling a role in a mission, the system should assign the one that can execute its part in less time.
-% While evaluating the required capabilities required level of the battery, and time to execute a mission, the system may be required to consult external systems (e.g., a system that contains the map of the environment, with updated information about the availability of corridors).
+Each mission can be decomposed into tasks that are to be executed by specific roles within the plan. Condition in the environment can influence the mission plan.
+The coordinating system receives mission requests, with mission plans, involving one or more roles assigned to robots, and coordinates the executing by assigning robots to these roles. The assigned robots should be chosen between the ones available in the environment. The system should avoid failures due to low battery level by assigning only robots with sufficient batteries. The system should select only robots that have the required capabilities. If more than one robot is capable of fulfilling a role in a mission, the system should assign the one that can execute its part in less time.
+While evaluating the required capabilities required level of the battery, and time to execute a mission, the system may be required to consult external systems (e.g., a system that contains the map of the environment, with updated information about the availability of corridors).
 
 
 ## Requirements
