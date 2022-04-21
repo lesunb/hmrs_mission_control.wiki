@@ -7,6 +7,4 @@ The mission_control runtimes is divided in 6 high-level modules (i.e., Packages 
 - **utils** - simple common functions such as logging and constants lookup.
 
 
-Furthermore, an application using mission_control will provide Environment Description Servicees, Skill Descriptors and Skill Implementations and independent modules. 
-
-After iterations of refactoring, we believe that this modules have sets of cohesive responsibililties and the project would not benefit of further spliting the modules.
+Furthermore, an application using mission_control will provide Environment Description Servicees, Skill Descriptors and Skill Implementations and independent modules.
