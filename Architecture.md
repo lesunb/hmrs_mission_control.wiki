@@ -26,7 +26,20 @@ deeco_integration depends on data_model, coordination, execution, and deeco.
 
 Furthermore, an application using mission_control will provide Environment Description Services, Skill Descriptors and Skill Implementations, and independent modules.
 
+#### Coordination
 
+- Environment Description Services
+
+
+
+- Skill Descriptors
+
+
+
+
+#### Execution
+
+Skill Implementations
 
 
 
